@@ -1,0 +1,17 @@
+sample	Env	SourceSink
+P1	P1	source
+P2	P2	source
+P3	P3	source
+P4	P4	source
+P5	P5	source
+P6	P6	source
+P7	P7	source
+P8	P8	source
+GL19	GL19	sink
+GL29	GL29	sink
+GL39	GL39	sink
+GL49	GL49	sink
+GL59	GL59	sink
+GL69	GL69	sink
+GL79	GL79	sink
+GL89	GL89	sink

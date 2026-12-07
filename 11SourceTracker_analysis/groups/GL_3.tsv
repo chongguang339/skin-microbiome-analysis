@@ -1,0 +1,17 @@
+sample	Env	SourceSink
+P1	P1	source
+P2	P2	source
+P3	P3	source
+P4	P4	source
+P5	P5	source
+P6	P6	source
+P7	P7	source
+P8	P8	source
+GL13	GL13	sink
+GL23	GL23	sink
+GL33	GL33	sink
+GL43	GL43	sink
+GL53	GL53	sink
+GL63	GL63	sink
+GL73	GL73	sink
+GL83	GL83	sink

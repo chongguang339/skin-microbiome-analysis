@@ -1,0 +1,17 @@
+sample	Env	SourceSink
+P1	P1	source
+P2	P2	source
+P3	P3	source
+P4	P4	source
+P5	P5	source
+P6	P6	source
+P7	P7	source
+P8	P8	source
+PP13	PP13	sink
+PP23	PP23	sink
+PP33	PP33	sink
+PP43	PP43	sink
+PP53	PP53	sink
+PP63	PP63	sink
+PP73	PP73	sink
+PP83	PP83	sink
