@@ -1,0 +1,73 @@
+SampleID,Participant,Material,Contact,Group,ContactGroup
+P1,1,Palm skin,0,Palm skin,Palm skin
+P2,2,Palm skin,0,Palm skin,Palm skin
+P3,3,Palm skin,0,Palm skin,Palm skin
+P4,4,Palm skin,0,Palm skin,Palm skin
+P5,5,Palm skin,0,Palm skin,Palm skin
+P6,6,Palm skin,0,Palm skin,Palm skin
+P7,7,Palm skin,0,Palm skin,Palm skin
+P8,8,Palm skin,0,Palm skin,Palm skin
+GL13,1,GL,3,GL-3,Palm-3
+GL23,2,GL,3,GL-3,Palm-3
+GL33,3,GL,3,GL-3,Palm-3
+GL43,4,GL,3,GL-3,Palm-3
+GL53,5,GL,3,GL-3,Palm-3
+GL63,6,GL,3,GL-3,Palm-3
+GL73,7,GL,3,GL-3,Palm-3
+GL83,8,GL,3,GL-3,Palm-3
+SS13,1,SS,3,SS-3,Palm-3
+SS23,2,SS,3,SS-3,Palm-3
+SS33,3,SS,3,SS-3,Palm-3
+SS43,4,SS,3,SS-3,Palm-3
+SS53,5,SS,3,SS-3,Palm-3
+SS63,6,SS,3,SS-3,Palm-3
+SS73,7,SS,3,SS-3,Palm-3
+SS83,8,SS,3,SS-3,Palm-3
+PP13,1,PP,3,PP-3,Palm-3
+PP23,2,PP,3,PP-3,Palm-3
+PP33,3,PP,3,PP-3,Palm-3
+PP43,4,PP,3,PP-3,Palm-3
+PP53,5,PP,3,PP-3,Palm-3
+PP63,6,PP,3,PP-3,Palm-3
+PP73,7,PP,3,PP-3,Palm-3
+PP83,8,PP,3,PP-3,Palm-3
+PU13,1,PU,3,PU-3,Palm-3
+PU23,2,PU,3,PU-3,Palm-3
+PU33,3,PU,3,PU-3,Palm-3
+PU43,4,PU,3,PU-3,Palm-3
+PU53,5,PU,3,PU-3,Palm-3
+PU63,6,PU,3,PU-3,Palm-3
+PU73,7,PU,3,PU-3,Palm-3
+PU83,8,PU,3,PU-3,Palm-3
+GL19,1,GL,9,GL-9,Palm-9
+GL29,2,GL,9,GL-9,Palm-9
+GL39,3,GL,9,GL-9,Palm-9
+GL49,4,GL,9,GL-9,Palm-9
+GL59,5,GL,9,GL-9,Palm-9
+GL69,6,GL,9,GL-9,Palm-9
+GL79,7,GL,9,GL-9,Palm-9
+GL89,8,GL,9,GL-9,Palm-9
+SS19,1,SS,9,SS-9,Palm-9
+SS29,2,SS,9,SS-9,Palm-9
+SS39,3,SS,9,SS-9,Palm-9
+SS49,4,SS,9,SS-9,Palm-9
+SS59,5,SS,9,SS-9,Palm-9
+SS69,6,SS,9,SS-9,Palm-9
+SS79,7,SS,9,SS-9,Palm-9
+SS89,8,SS,9,SS-9,Palm-9
+PP19,1,PP,9,PP-9,Palm-9
+PP29,2,PP,9,PP-9,Palm-9
+PP39,3,PP,9,PP-9,Palm-9
+PP49,4,PP,9,PP-9,Palm-9
+PP59,5,PP,9,PP-9,Palm-9
+PP69,6,PP,9,PP-9,Palm-9
+PP79,7,PP,9,PP-9,Palm-9
+PP89,8,PP,9,PP-9,Palm-9
+PU19,1,PU,9,PU-9,Palm-9
+PU29,2,PU,9,PU-9,Palm-9
+PU39,3,PU,9,PU-9,Palm-9
+PU49,4,PU,9,PU-9,Palm-9
+PU59,5,PU,9,PU-9,Palm-9
+PU69,6,PU,9,PU-9,Palm-9
+PU79,7,PU,9,PU-9,Palm-9
+PU89,8,PU,9,PU-9,Palm-9
